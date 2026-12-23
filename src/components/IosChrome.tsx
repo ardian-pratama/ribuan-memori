@@ -46,6 +46,9 @@ export const IosChrome: React.FC<IosChromeProps> = ({
 
         <div
           style={{
+            position: 'absolute',
+            left: '50%',
+            transform: 'translateX(-50%)',
             width: 300,
             height: 82,
             borderRadius: 42,
